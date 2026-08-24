@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Foto pendiente del Old City Butiq Hotel">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f7a8c"/>
+      <stop offset="1" stop-color="#0f2a43"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g1)"/>
+  <g fill="#e0a94e" opacity="0.9">
+    <path d="M400 150c-30 0-55 22-55 55h110c0-33-25-55-55-55z"/>
+    <rect x="345" y="205" width="110" height="130" rx="6"/>
+    <rect x="360" y="235" width="24" height="60" rx="12" fill="#0f2a43"/>
+    <rect x="416" y="235" width="24" height="60" rx="12" fill="#0f2a43"/>
+    <circle cx="400" cy="130" r="6"/>
+    <rect x="397" y="110" width="6" height="24"/>
+  </g>
+  <text x="400" y="385" text-anchor="middle" fill="#fbf6ee" font-family="Poppins, sans-serif" font-size="26" font-weight="600">Old City Butiq Hotel</text>
+  <text x="400" y="415" text-anchor="middle" fill="#fbf6ee" font-family="Poppins, sans-serif" font-size="16" opacity="0.75">Foto pendiente de añadir 📷</text>
+</svg>
